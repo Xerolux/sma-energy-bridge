@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.4.2
+
+- Build on the current Home Assistant Alpine 3.24 base image with Python 3.14.
+  The base image now comes from the `Dockerfile` directly, replacing the
+  deprecated `build.yaml`.
+- Label the image as a Home Assistant app and drop the unused `icon` and `logo`
+  keys from the app configuration.
+- Update the GitHub Actions for the tests and the documentation site to their
+  Node.js 24 versions and run the test suite inside the built image.
+- Use `device_address` instead of `slave` in the optional Home Assistant Modbus
+  package. Both keys are identical in Home Assistant 2026.12.
+- Update the artwork dependency to Pillow 13.0.0, which closes the open security
+  advisories of 12.3.0. The icons are unchanged.
+
 ## 0.4.1
 
 - Refresh the Home Assistant app icon and logo with a mint signal trace over a bridge. Both assets use transparent corners and are designed for light and dark themes.

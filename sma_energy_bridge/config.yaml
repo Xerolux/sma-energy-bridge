@@ -1,5 +1,5 @@
 name: "SMA Energy Bridge (Beta)"
-version: "0.4.1"
+version: "0.4.2"
 slug: "sma_energy_bridge"
 description: "Bridge a SolarEdge SunSpec or custom Modbus TCP grid meter to SMA Speedwire. For display/testing only."
 url: "https://github.com/Xerolux/sma-energy-bridge"
@@ -10,8 +10,6 @@ startup: application
 boot: manual
 init: false
 host_network: true
-icon: true
-logo: true
 options:
   source_profile: solaredge_sunspec
   custom_modbus_function: 3

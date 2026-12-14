@@ -48,7 +48,7 @@ The command reads one sample and prints grid power, import and export in kWh, an
 
 ## Native Home Assistant Modbus
 
-Use [the optional package](examples/home-assistant-modbus.yaml) if you want HA entities for the same meter. Enable [Home Assistant packages](https://www.home-assistant.io/docs/configuration/packages/), copy the package into your packages directory, and set `sma_bridge_modbus_host` in `secrets.yaml`. The example uses SolarEdge Meter 1, TCP port 502 and unit ID 1. Check for existing SolarEdge entities before enabling additional polling. Keep the raw entity IDs used by the templates and select the two kWh entities as grid consumption and return to grid in the Energy dashboard. The native package publishes HA entities. The app handles Speedwire transmission independently.
+Use [the optional package](examples/home-assistant-modbus.yaml) if you want HA entities for the same meter. Enable [Home Assistant packages](https://www.home-assistant.io/docs/configuration/packages/), copy the package into your packages directory, and set `sma_bridge_modbus_host` in `secrets.yaml`. The example uses SolarEdge Meter 1, TCP port 502 and unit ID 1. Check for existing SolarEdge entities before enabling additional polling. Select the two kWh entities as grid consumption and return to grid in the Energy dashboard. The native package publishes HA entities. The app handles Speedwire transmission independently.
 
 ## Live verification
 
@@ -85,7 +85,7 @@ Keep `transmit_enabled: false` until the grid values and assignment have been ve
 python -m unittest discover -s tests -v
 python -m py_compile sma_energy_bridge/main.py scripts/verify_against_ha.py
 ruff check .        # pip install ruff
-python -m pip install Pillow==12.3.0   # optional artwork dependency
+python -m pip install Pillow==13.0.0   # optional artwork dependency
 python scripts/make_icons.py           # regenerate icon.png / logo.png
 ```
 

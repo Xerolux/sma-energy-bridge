@@ -30,21 +30,21 @@ modbus:
       # --- guard sensors: verify before trusting the scaled sensors ---
       - name: SMA Bridge Meter DID
         unique_id: sma_bridge_meter_did
-        slave: 1
+        device_address: 1
         address: 40188
         input_type: holding
         data_type: uint16
         scan_interval: 60
       - name: SMA Bridge Power Scale Factor
         unique_id: sma_bridge_power_sf
-        slave: 1
+        device_address: 1
         address: 40210
         input_type: holding
         data_type: int16
         scan_interval: 60
       - name: SMA Bridge Energy Scale Factor
         unique_id: sma_bridge_energy_sf
-        slave: 1
+        device_address: 1
         address: 40242
         input_type: holding
         data_type: int16
@@ -52,7 +52,7 @@ modbus:
       # --- physical values (scale factors pinned at the verified meter) ---
       - name: SMA Bridge Grid Power
         unique_id: sma_bridge_grid_power
-        slave: 1
+        device_address: 1
         address: 40206
         input_type: holding
         data_type: int16
@@ -64,7 +64,7 @@ modbus:
         scan_interval: 10
       - name: SMA Bridge Grid Import
         unique_id: sma_bridge_grid_import
-        slave: 1
+        device_address: 1
         address: 40234
         input_type: holding
         data_type: uint32     # big-endian, matches the SolarEdge register order
@@ -76,7 +76,7 @@ modbus:
         scan_interval: 10
       - name: SMA Bridge Grid Export
         unique_id: sma_bridge_grid_export
-        slave: 1
+        device_address: 1
         address: 40226
         input_type: holding
         data_type: uint32

@@ -1,6 +1,6 @@
-"""Render the Home Assistant PNG assets with Pillow 12.3.0.
+"""Render the Home Assistant PNG assets with Pillow 13.0.0.
 
-Install the artwork dependency with `python -m pip install Pillow==12.3.0`
+Install the artwork dependency with `python -m pip install Pillow==13.0.0`
 and run `python scripts/make_icons.py` from the repository root.
 """
 
